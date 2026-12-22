@@ -49,4 +49,6 @@ Open http://127.0.0.1:7860 and upload `data/store_handbook.pdf`.
 
 Python, ChromaDB, OpenAI API, LangChain text splitters, pypdf and Gradio.
 
-The sample handbook describes a fictional shop created for this demo.
+## Sample data
+
+`data/store_handbook.pdf` is a sample policy handbook for a fictional shoe shop, so the demo contains no real company or customer information.
