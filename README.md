@@ -2,7 +2,7 @@
 
 Ask questions about a PDF. The chatbot answers only from the document, gives the page number, and says "I don't know" when the answer is not there.
 
-![Screenshot of the chatbot](screenshot.png)
+![Screenshot of the chatbot](pdf-chatbot-new-design.png)
 
 ## Features
 
