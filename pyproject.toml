@@ -1,0 +1,25 @@
+[project]
+name = "pdf-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Zakir Ullah", email = "zakirajm25@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "gradio>=6.34.0",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.74.1",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.4",
+    "tokenizers<1",
+]
+
+[project.scripts]
+pdf-chatbot = "pdf_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
